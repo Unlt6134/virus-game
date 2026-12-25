@@ -99,7 +99,7 @@
       .game-card { padding: 11px; }
       .board-frame { width: min(100%, 330px); }
       .sidebar { grid-template-columns: 1fr 1fr; gap: 10px; }
-      .sidebar .info-card:last-child { grid-column: 1 / -1; }
+      .sidebar > .info-card:nth-child(3) { grid-column: 1 / -1; }
       .info-card { padding: 12px; }
       .tiny-note { display: none; }
       footer { margin-top: 20px; }
@@ -109,7 +109,7 @@
       .score-box { padding: 8px 6px; }
       .score-box b { font-size: 18px; }
       .sidebar { grid-template-columns: 1fr; }
-      .sidebar .info-card:last-child { grid-column: auto; }
+      .sidebar > .info-card:nth-child(3) { grid-column: auto; }
     }
   </style>
 </head>
